@@ -30,6 +30,17 @@ Three parameters can be adjusted (DTM cell size, slope-angle limits of the Toble
 - **Automated cartography:** intermediate figures built from reusable `.lyrx` styles; final layout generated from `.mapx` and `.pagx` templates, updated with `arcpy.mp` and exported at 600 dpi.
 - **Structured data management:** project-relative paths, a staging geodatabase for intermediate data, inputs standardised to ETRS89 / UTM 30N (EPSG:25830) and feature-count checks at each preparation step.
 
+## Requirements
+
+- ArcGIS Pro [version tested, 3.7.1] with Python 3 (ArcPy)
+- Spatial Analyst and 3D Analyst extensions
+
+## How to Run
+
+1. Clone or download the repository, keeping the folder structure unchanged.
+2. Open `cova-barriada-gis-accessibility.aprx` in ArcGIS Pro.
+3. Open `Cova_Barriada_Least_Cost_Analysis.ipynb` from the project, adjust the three parameters if required and run all cells.
+
 ## Repository Structure
 
 | Path | Content |
@@ -45,6 +56,14 @@ Three parameters can be adjusted (DTM cell size, slope-angle limits of the Toble
 
 The staging geodatabase (`STAGING/STAGING.gdb`) is created on first execution.
 
+## Data Sources
+
+Topographic and bathymetric source data are © [Instituto Geográfico Nacional (IGN)](https://www.ign.es) and the Ministerio de Agricultura, Pesca y Alimentación (MAPA), released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The data in `DATA/RAW` have been clipped to the study area and reprojected to ETRS89 / UTM 30N (EPSG:25830). Full dataset details are documented in the [notebook](https://github.com/andresguilabert/cova-barriada-gis-accessibility/blob/main/Cova_Barriada_Least_Cost_Analysis.ipynb).
+
 ## Tools
 
 ArcGIS Pro · ArcPy · Python · Spatial Analyst · 3D Analyst
+
+## Licence
+
+The code in this repository is released under the [MIT Licence](LICENSE). Source datasets remain subject to the licences of their original providers (see Data Sources).
